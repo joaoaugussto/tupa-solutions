@@ -6,7 +6,7 @@ import tsconfigPaths from "vite-tsconfig-paths";
 
 // Endereço oficial, usado no canonical, na imagem de compartilhamento e nos dados para o Google.
 // Ao ligar um domínio próprio, troque aqui, em public/sitemap.xml e em public/robots.txt.
-const endereco = process.env["VITE_SITE_URL"] ?? "https://tupatech.pages.dev";
+const endereco = process.env["VITE_SITE_URL"] ?? "https://tupasolutions.pages.dev";
 
 export default defineConfig({
   define: { "import.meta.env.VITE_SITE_URL": JSON.stringify(endereco) },
