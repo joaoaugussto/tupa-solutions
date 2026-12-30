@@ -10,3 +10,6 @@ routeTree.gen.ts
 # Página antiga de download: mantida como está
 public/services.html
 public/assets
+
+# Verificação do Google Search Console: não alterar nem remover
+public/google*.html
