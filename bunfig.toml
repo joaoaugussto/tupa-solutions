@@ -1,0 +1,4 @@
+[install]
+saveTextLockfile = true
+# Trava de segurança: não instala versão publicada há menos de um dia.
+minimumReleaseAge = 86400
