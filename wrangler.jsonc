@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Site estático: a Cloudflare só entrega os arquivos prontos de dist/client.
-  "name": "tupatech",
+  "name": "tupa-solutions",
   "compatibility_date": "2026-12-01",
   // Monta o site mesmo se o painel estiver sem comando de build.
   "build": { "command": "bun run build" },

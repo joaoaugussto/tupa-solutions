@@ -4,15 +4,13 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 
-// Endereço usado no canonical e na imagem de compartilhamento. A hospedagem informa sozinha.
-// Quando houver domínio próprio, defina VITE_SITE_URL no painel da hospedagem.
+// Endereço usado no canonical e na imagem de compartilhamento. Com domínio próprio,
+// troque o endereço da Cloudflare abaixo.
 const vercel = process.env["VERCEL_PROJECT_PRODUCTION_URL"];
-// A Cloudflare informa o endereço daquela publicação (abc123.projeto.pages.dev).
-// O endereço fixo do site é o mesmo sem a primeira parte.
-const cloudflare = process.env["CF_PAGES_URL"]?.replace(
-  /^https:\/\/[^.]+\.([^.]+\.pages\.dev)$/,
-  "https://$1",
-);
+// A Cloudflare não informa o endereço durante o build, então ele fica fixo aqui.
+const cloudflare = process.env["WORKERS_CI"]
+  ? "https://tupa-solutions.tupatech2.workers.dev"
+  : undefined;
 const endereco =
   process.env["VITE_SITE_URL"] ??
   cloudflare ??
