@@ -8,9 +8,8 @@ import tsconfigPaths from "vite-tsconfig-paths";
 // troque o endereço da Cloudflare abaixo.
 const vercel = process.env["VERCEL_PROJECT_PRODUCTION_URL"];
 // A Cloudflare não informa o endereço durante o build, então ele fica fixo aqui.
-const cloudflare = process.env["WORKERS_CI"]
-  ? "https://tupa-solutions.tupatech2.workers.dev"
-  : undefined;
+const cloudflare =
+  process.env["CF_PAGES"] || process.env["WORKERS_CI"] ? "https://tupatech.pages.dev" : undefined;
 const endereco =
   process.env["VITE_SITE_URL"] ??
   cloudflare ??
