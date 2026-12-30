@@ -11,11 +11,29 @@ import { Navegacao, Rodape } from "@/components/site/moldura";
 import { ligarRolagem } from "@/components/site/rolagem";
 import { Sobre } from "@/components/site/sobre";
 import { Vitrine } from "@/components/site/vitrine";
-import { SITE_URL } from "@/lib/site";
+import { EMAIL, INSTAGRAM, SITE_URL, WHATSAPP_NUMERO } from "@/lib/site";
 
-const titulo = "Tupã Tech: do rascunho ao sistema";
+const titulo = "Tupã Tech | Desenvolvimento de sistemas sob medida";
 const descricao =
-  "Você conta como o seu negócio funciona. A Tupã Tech desenha, constrói e coloca o sistema para rodar.";
+  "A Tupã Tech é uma empresa de desenvolvimento de sistemas sob medida para pequenos negócios: oficina, obra, estoque e financeiro, no celular e no computador.";
+
+// Diz ao Google, em formato que ele entende, quem é a empresa.
+const empresa = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#empresa`,
+  name: "Tupã Tech",
+  alternateName: ["TupaTech", "Tupa Tech", "Tupã Solutions"],
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/logo.png`,
+  image: `${SITE_URL}/og.jpg`,
+  description: descricao,
+  email: EMAIL,
+  telephone: `+${WHATSAPP_NUMERO}`,
+  areaServed: "BR",
+  knowsAbout: ["Desenvolvimento de sistemas", "Sistemas web", "Aplicativos para empresas"],
+  sameAs: [INSTAGRAM],
+};
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -34,6 +52,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:image", content: `${SITE_URL}/og.jpg` },
     ],
     links: [{ rel: "canonical", href: `${SITE_URL}/` }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(empresa) }],
   }),
   component: Home,
 });

@@ -4,16 +4,9 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 
-// Endereço usado no canonical e na imagem de compartilhamento. Com domínio próprio,
-// troque o endereço da Cloudflare abaixo.
-const vercel = process.env["VERCEL_PROJECT_PRODUCTION_URL"];
-// A Cloudflare não informa o endereço durante o build, então ele fica fixo aqui.
-const cloudflare =
-  process.env["CF_PAGES"] || process.env["WORKERS_CI"] ? "https://tupatech.pages.dev" : undefined;
-const endereco =
-  process.env["VITE_SITE_URL"] ??
-  cloudflare ??
-  (vercel ? `https://${vercel}` : "http://localhost:3000");
+// Endereço oficial, usado no canonical, na imagem de compartilhamento e nos dados para o Google.
+// Ao ligar um domínio próprio, troque aqui, em public/sitemap.xml e em public/robots.txt.
+const endereco = process.env["VITE_SITE_URL"] ?? "https://tupatech.pages.dev";
 
 export default defineConfig({
   define: { "import.meta.env.VITE_SITE_URL": JSON.stringify(endereco) },
