@@ -31,7 +31,7 @@ export function Contato({ mudar }: { mudar: MudarCor }) {
     setErro("");
     // Sem servidor: a mensagem segue pelo WhatsApp da própria pessoa, já escrita.
     const link = whatsapp(
-      `Oi! Sou ${dados.data.name} e vim pelo site da Tupã Tech.\n\n${dados.data.message}\n\nMeu WhatsApp: ${telefone}`,
+      `Oi! Sou ${dados.data.name} e vim pelo site da Tupã Solutions.\n\n${dados.data.message}\n\nMeu WhatsApp: ${telefone}`,
     );
     setConversa(link);
     const aba = window.open(link, "_blank");
@@ -53,7 +53,9 @@ export function Contato({ mudar }: { mudar: MudarCor }) {
               <Check aria-hidden="true" />
             </span>
             <h3>Falta só enviar no WhatsApp</h3>
-            <p>Sua mensagem já está escrita na conversa com a Tupã Tech. Aperte enviar por lá.</p>
+            <p>
+              Sua mensagem já está escrita na conversa com a Tupã Solutions. Aperte enviar por lá.
+            </p>
             <a className="botao botao-ambar" href={conversa} target="_blank" rel="noreferrer">
               Abrir o WhatsApp
             </a>
@@ -128,7 +130,7 @@ export function Contato({ mudar }: { mudar: MudarCor }) {
             <li>
               <a
                 href={whatsapp(
-                  "Oi! Vim pelo site da Tupã Tech e quero conversar sobre um sistema.",
+                  "Oi! Vim pelo site da Tupã Solutions e quero conversar sobre um sistema.",
                 )}
                 target="_blank"
                 rel="noreferrer"

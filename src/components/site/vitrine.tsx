@@ -187,7 +187,7 @@ export function Vitrine({ mudar }: { mudar: MudarCor }) {
       data-secao="sistemas"
       className="vitrine"
       data-foco={foco.sistema ?? undefined}
-      aria-label="Sistemas da Tupã Tech"
+      aria-label="Sistemas da Tupã Solutions"
     >
       <span id="sistemas" className="vitrine-ancora" />
       <div className="vitrine-palco">

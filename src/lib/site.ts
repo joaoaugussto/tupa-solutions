@@ -1,4 +1,4 @@
-/** Dados públicos da Tupã Tech usados em mais de um lugar do site. */
+/** Dados públicos da Tupã Solutions usados em mais de um lugar do site. */
 export const EMAIL = "tupatech2@gmail.com";
 export const INSTAGRAM = "https://www.instagram.com/tupasolutions";
 export const WHATSAPP_NUMERO = "5517996753028";

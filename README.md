@@ -1,6 +1,6 @@
-# Tupã Tech
+# Tupã Solutions
 
-Site da Tupã Tech: hero, sobre, vitrine 3D dos sistemas, diferenciais e contato.
+Site da Tupã Solutions: hero, sobre, vitrine 3D dos sistemas, diferenciais e contato.
 
 ## Rodar no computador
 

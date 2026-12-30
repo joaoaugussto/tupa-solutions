@@ -74,16 +74,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Tupã Tech | Desenvolvimento de sistemas sob medida" },
+      { title: "Tupã Solutions | Desenvolvimento de sistemas sob medida" },
       {
         name: "description",
-        content: "A Tupã Tech desenha, constrói e coloca o seu sistema para rodar.",
+        content: "A Tupã Solutions desenha, constrói e coloca o seu sistema para rodar.",
       },
-      { name: "author", content: "Tupã Tech" },
-      { property: "og:title", content: "Tupã Tech | Desenvolvimento de sistemas sob medida" },
+      { name: "author", content: "Tupã Solutions" },
+      { property: "og:title", content: "Tupã Solutions | Desenvolvimento de sistemas sob medida" },
       {
         property: "og:description",
-        content: "A Tupã Tech desenha, constrói e coloca o seu sistema para rodar.",
+        content: "A Tupã Solutions desenha, constrói e coloca o seu sistema para rodar.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

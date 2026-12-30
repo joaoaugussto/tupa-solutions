@@ -15,9 +15,9 @@ import { Titulo } from "@/components/site/titulo";
 import { useEntrada } from "@/components/site/use-entrada";
 
 const TEXTO =
-  "Muita empresa boa ainda vive de caderno, planilha e memória. A Tupã Tech entra na rotina, entende onde o tempo e o dinheiro escapam e transforma isso em um sistema simples de\u00a0usar.";
+  "Muita empresa boa ainda vive de caderno, planilha e memória. A Tupã Solutions entra na rotina, entende onde o tempo e o dinheiro escapam e transforma isso em um sistema simples de\u00a0usar.";
 const PALAVRAS = TEXTO.split(" ");
-const DESTAQUES = new Set(["Tupã", "Tech", "dinheiro", "transforma", "sistema"]);
+const DESTAQUES = new Set(["Tupã", "Solutions", "dinheiro", "transforma", "sistema"]);
 const destaque = (palavra: string) => (DESTAQUES.has(palavra) ? "destaque" : undefined);
 
 const OBJETIVOS = [
@@ -83,7 +83,7 @@ export function Sobre({ mudar }: { mudar: MudarCor }) {
       </div>
       <div className="sobre-abertura" ref={abertura} />
       <div id="sobre" className="faixa sobre-miolo">
-        <p className="sobre-marca">Sobre a Tupã Tech</p>
+        <p className="sobre-marca">Sobre a Tupã Solutions</p>
         <Titulo texto="Sistema bom também é para negócio pequeno." />
         <p className="sobre-texto" ref={texto}>
           {calmo

@@ -47,7 +47,13 @@ export function Diferenciais({ mudar }: { mudar: MudarCor }) {
             <motion.div className="nucleo-anel" style={calmo ? {} : { rotate: giro }}>
               <Anel />
             </motion.div>
-            <img src={emblema} width="300" height="300" alt="Emblema da Tupã Tech" loading="lazy" />
+            <img
+              src={emblema}
+              width="300"
+              height="300"
+              alt="Emblema da Tupã Solutions"
+              loading="lazy"
+            />
           </div>
           <svg
             className="nucleo-fios"

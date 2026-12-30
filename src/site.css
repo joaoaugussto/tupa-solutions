@@ -1412,7 +1412,16 @@ html.lenis {
     margin-left: 0;
   }
 }
-@media (max-width: 350px) {
+@media (max-width: 380px) {
+  .barra .marca {
+    font-size: 0.95rem;
+    gap: 7px;
+  }
+  .barra .botao-barra {
+    padding: 0 0.85em;
+  }
+}
+@media (max-width: 345px) {
   .barra .marca span {
     display: none;
   }

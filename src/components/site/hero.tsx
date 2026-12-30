@@ -28,8 +28,8 @@ function Texto({ copia }: { copia?: boolean }) {
         <br /> ao sistema.
       </H>
       <p>
-        Você conta como o seu negócio funciona. A Tupã Tech desenha, constrói e coloca o sistema
-        para rodar.
+        Você conta como o seu negócio funciona. A Tupã Solutions desenha, constrói e coloca o
+        sistema para rodar.
       </p>
       <div className="botoes">
         <Magnet padding={50} magnetStrength={5}>
@@ -61,7 +61,7 @@ function Cena({ rascunho }: { rascunho?: boolean }) {
         src={rascunho ? gravura : capivara}
         width="710"
         height="860"
-        alt={rascunho ? "" : "Capivara da Tupã Tech trabalhando em um notebook"}
+        alt={rascunho ? "" : "Capivara da Tupã Solutions trabalhando em um notebook"}
         fetchPriority="high"
         draggable={false}
       />

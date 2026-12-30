@@ -16,9 +16,9 @@ const LINKS = [
 
 export function Marca() {
   return (
-    <Link to="/" className="marca" aria-label="Tupã Tech, página inicial">
+    <Link to="/" className="marca" aria-label="Tupã Solutions, página inicial">
       <img src={emblema} width="38" height="38" alt="" />
-      <span>Tupã Tech</span>
+      <span>Tupã Solutions</span>
     </Link>
   );
 }
@@ -65,7 +65,7 @@ export function Navegacao() {
         </nav>
         <a href="#contato" className="botao botao-ambar botao-barra">
           <span className="so-largo">Fale com um especialista</span>
-          <span className="so-estreito">Falar com a gente</span>
+          <span className="so-estreito">Conversar</span>
         </a>
         <button
           type="button"
@@ -88,12 +88,12 @@ export function Rodape() {
       <div className="faixa rodape-linha">
         <Marca />
         <nav aria-label="Contatos">
-          <a href={whatsapp("Oi! Vim pelo site da Tupã Tech.")}>WhatsApp</a>
+          <a href={whatsapp("Oi! Vim pelo site da Tupã Solutions.")}>WhatsApp</a>
           <a href={INSTAGRAM}>Instagram</a>
           <a href="/services.html">Baixar os apps</a>
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
         </nav>
-        <span>© {new Date().getFullYear()} Tupã Tech</span>
+        <span>© {new Date().getFullYear()} Tupã Solutions</span>
       </div>
     </footer>
   );

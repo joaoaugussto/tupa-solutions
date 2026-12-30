@@ -13,17 +13,17 @@ import { Sobre } from "@/components/site/sobre";
 import { Vitrine } from "@/components/site/vitrine";
 import { EMAIL, INSTAGRAM, SITE_URL, WHATSAPP_NUMERO } from "@/lib/site";
 
-const titulo = "Tupã Tech | Desenvolvimento de sistemas sob medida";
+const titulo = "Tupã Solutions | Desenvolvimento de sistemas sob medida";
 const descricao =
-  "A Tupã Tech é uma empresa de desenvolvimento de sistemas sob medida para pequenos negócios: oficina, obra, estoque e financeiro, no celular e no computador.";
+  "A Tupã Solutions é uma empresa de desenvolvimento de sistemas sob medida para pequenos negócios: oficina, obra, estoque e financeiro, no celular e no computador.";
 
 // Diz ao Google, em formato que ele entende, quem é a empresa.
 const empresa = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${SITE_URL}/#empresa`,
-  name: "Tupã Tech",
-  alternateName: ["TupaTech", "Tupa Tech", "Tupã Solutions"],
+  name: "Tupã Solutions",
+  alternateName: ["Tupa Solutions", "TupaSolutions"],
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og.jpg`,
