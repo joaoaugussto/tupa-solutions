@@ -1271,8 +1271,15 @@ html.lenis {
   .vitrine-nota {
     display: none;
   }
+  /* As telas do computador empilham; as do celular continuam lado a lado enquanto couber. */
+  .parada [data-sistema="carnegie"] ul {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 620px) {
   .parada ul {
     grid-template-columns: 1fr;
+    max-width: 340px;
   }
 }
 @media (max-width: 860px) {
