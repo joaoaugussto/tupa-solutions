@@ -2,6 +2,17 @@
   command = "bun run build"
   publish = "dist/client"
 
+# Os APKs passam de 10 MB, limite prático da Netlify. Ficam em apps/ e o GitHub entrega.
+[[redirects]]
+  from = "/assets/apk/*"
+  to = "https://raw.githubusercontent.com/joaoaugussto/tupa-solutions/main/apps/:splat"
+  status = 302
+
+[[redirects]]
+  from = "/novidades.html"
+  to = "/"
+  status = 302
+
 [[redirects]]
   from = "/sistemas"
   to = "/#sistemas"

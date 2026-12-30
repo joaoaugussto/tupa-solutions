@@ -23,4 +23,4 @@ O build gera o site pronto em `dist/client`. A hospedagem (Netlify ou Vercel) ro
 
 ## Download dos apps
 
-`/services.html` é a página em que os clientes baixam o MechUp e o EstoqueMax. Para atualizar um app, troque o arquivo em `public/assets/apk` mantendo o nome.
+`/services.html` é a página em que os clientes baixam o MechUp e o EstoqueMax. Para atualizar um app, troque o arquivo em `apps` mantendo o nome. O link `/assets/apk/...` do site leva para ele no GitHub, então o repositório precisa continuar público.

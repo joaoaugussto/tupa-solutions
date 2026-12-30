@@ -6,6 +6,11 @@
   "outputDirectory": "dist/client",
   "redirects": [
     {
+      "source": "/assets/apk/:arquivo",
+      "destination": "https://raw.githubusercontent.com/joaoaugussto/tupa-solutions/main/apps/:arquivo",
+      "permanent": false
+    },
+    {
       "source": "/sistemas",
       "destination": "/#sistemas",
       "permanent": false
