@@ -19,7 +19,7 @@ bun run test
 bun run build
 ```
 
-O build gera o site pronto em `dist/client`. A hospedagem (Netlify ou Vercel) roda isso sozinha a cada envio para `main`.
+O build gera o site pronto em `dist/client`. A Cloudflare Pages roda isso sozinha a cada envio para `main`.
 
 ## Download dos apps
 

@@ -4,14 +4,18 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 
-// Endereço usado no canonical e na imagem de compartilhamento. A hospedagem informa sozinha
-// (URL na Netlify, VERCEL_PROJECT_PRODUCTION_URL na Vercel) e passa a ser o domínio próprio
-// assim que um for ligado ao projeto.
+// Endereço usado no canonical e na imagem de compartilhamento. A hospedagem informa sozinha.
+// Quando houver domínio próprio, defina VITE_SITE_URL no painel da hospedagem.
 const vercel = process.env["VERCEL_PROJECT_PRODUCTION_URL"];
-const netlify = process.env["NETLIFY"] ? process.env["URL"] : undefined;
+// A Cloudflare informa o endereço daquela publicação (abc123.projeto.pages.dev).
+// O endereço fixo do site é o mesmo sem a primeira parte.
+const cloudflare = process.env["CF_PAGES_URL"]?.replace(
+  /^https:\/\/[^.]+\.([^.]+\.pages\.dev)$/,
+  "https://$1",
+);
 const endereco =
   process.env["VITE_SITE_URL"] ??
-  netlify ??
+  cloudflare ??
   (vercel ? `https://${vercel}` : "http://localhost:3000");
 
 export default defineConfig({
